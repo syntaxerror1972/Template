@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alex Morgan · Film Credits</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Six+Caps&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>:root{}*,*::before,*::after{box-sizing:border-box}html,body{margin:0;overflow-x:clip}img,svg{max-width:100%}a{color:inherit}
+
+body{background:#050505;color:#f1ece2;font:17px/1.6 'Crimson Pro',serif;overflow-x:clip}
+.lb{position:fixed;left:0;right:0;height:7vh;background:#000;z-index:10}.lb.t{top:0}.lb.b{bottom:0}
+.grain{position:fixed;inset:-50%;z-index:9;pointer-events:none;opacity:.08;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E");animation:gr .4s steps(4) infinite}
+@keyframes gr{25%{transform:translate(-5%,3%)}50%{transform:translate(4%,-6%)}75%{transform:translate(-2%,5%)}}
+.open{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:radial-gradient(ellipse at center,#1d1913,#050505 70%)}
+.seq{position:relative;height:40vh;width:100%;display:grid;place-items:center}
+.seq p{position:absolute;margin:0;font:400 clamp(1rem,2vw,1.4rem) 'Six Caps',sans-serif;letter-spacing:.6em;font-size:clamp(1.6rem,3vw,2.4rem)}
+.seq .sBIG{font-size:clamp(5rem,20vw,16rem);letter-spacing:.05em;line-height:.9;color:#f4d58d}
+.js .seq p{opacity:0;animation:cr 3.2s calc(var(--i) * 2.6s) both}.js .seq p:last-child{animation:cr2 3s calc(var(--i) * 2.6s) both}
+@keyframes cr{0%{opacity:0;letter-spacing:1.2em;filter:blur(8px)}20%,75%{opacity:1;filter:none}100%{opacity:0}}
+@keyframes cr2{0%{opacity:0;filter:blur(8px)}30%,100%{opacity:1;filter:none}}
+.js .sBIG{animation-name:cr3!important}@keyframes cr3{0%{opacity:0;transform:scale(1.3)}20%,75%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(.95)}}
+.tag{font-style:italic;max-width:640px;color:#b4ab99;padding:0 20px}.js .tag{animation:fd 2s 10s both}@keyframes fd{from{opacity:0}}
+section{max-width:1100px;margin:auto;padding:12vh 24px}
+h2{font:400 clamp(3rem,10vw,8rem)/1 'Six Caps';letter-spacing:.1em;color:#f4d58d;margin:0 0 50px;text-align:center}
+.film{display:grid;grid-template-columns:260px 1fr;gap:40px;margin-bottom:70px;align-items:start}
+.poster{aspect-ratio:2/3;background:linear-gradient(170deg,hsl(var(--h),60%,40%),#000 80%);display:flex;flex-direction:column;justify-content:flex-end;padding:20px;box-shadow:0 30px 60px #000;position:relative;overflow:hidden}
+.poster::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 30%,#fff4,transparent 50%)}
+.yr{position:absolute;top:14px;left:20px;font:400 1.4rem 'Six Caps';letter-spacing:.3em}.poster b{font:400 3rem/1 'Six Caps';letter-spacing:.05em;position:relative}.poster i{color:#f4d58d;font-style:normal;letter-spacing:.2em;position:relative}
+.gn{text-transform:uppercase;letter-spacing:.2em;font-size:13px;color:#b4ab99}.syn h3{font:600 2.2rem/1.1 'Crimson Pro';margin:.1em 0 .4em}
+.js .film[data-r]{transition:opacity 1s,transform 1s}.js .film:not(.in){opacity:0;transform:scale(1.06)}
+.crs{max-width:700px;margin:auto}.cr{display:flex;align-items:baseline;gap:12px;font-size:1.3rem;padding:6px 0}.cr i{flex:1;border-bottom:1px dotted #f1ece255}.cr b{font:400 1.8rem 'Six Caps';letter-spacing:.1em;color:#f4d58d}
+.lau{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px}
+.lr{display:flex;align-items:center;justify-content:center;gap:10px;text-align:center}.lr>span{font-size:4rem;color:#f4d58d;line-height:1}.lr .m{transform:scaleX(-1)}
+.lr small{display:block;letter-spacing:.3em;font-size:11px;color:#f4d58d}.lr b{display:block;font-size:1.2rem}.lr em{font-size:14px;color:#b4ab99}
+.roll{height:100vh;overflow:hidden;position:relative;-webkit-mask:linear-gradient(transparent,#000 20%,#000 80%,transparent);mask:linear-gradient(transparent,#000 20%,#000 80%,transparent)}
+.rc{text-align:center;position:absolute;left:0;right:0;top:100%;animation:up 40s linear infinite}@keyframes up{to{transform:translateY(calc(-100% - 100vh))}}
+html.thumb .rc,.roll:hover .rc{animation-play-state:paused}html.thumb .rc{position:relative;top:0}html.thumb .roll{height:auto;-webkit-mask:none;mask:none}
+.rc h4{letter-spacing:.4em;font:400 1.2rem 'Six Caps';color:#b4ab99;margin:40px 0 4px;font-size:1.6rem}.rc p{margin:0;font-size:1.3rem}.rc a{color:#f4d58d}.fin{font-size:5rem!important;color:#f4d58d!important;margin-top:120px!important}
+.js [data-r]:not(.film){transition:opacity 1.2s}.js [data-r]:not(.film):not(.in){opacity:0}
+@media(max-width:700px){.film{grid-template-columns:1fr}.poster{max-width:240px}}
+
+
+@media print{[data-r]{opacity:1!important;transform:none!important;filter:none!important;clip-path:none!important}
+canvas,.noprint{display:none!important}*{animation:none!important;transition:none!important}}
+html.thumb *,html.thumb *::before,html.thumb *::after{animation-play-state:paused!important;transition:none!important}
+html.thumb [data-r]{opacity:1!important;transform:none!important;filter:none!important;clip-path:none!important}
+</style></head>
+<body>
+<div class="lb t"></div><div class="lb b"></div><div class="grain"></div>
+<section class="open"><div class="seq"><p class="sA" style="--i:0">AUSTIN, TX PRODUCTION</p><p class="s" style="--i:1">A FILM BY</p><p class="sBIG" style="--i:2">ALEX MORGAN</p><p class="s" style="--i:3">SENIOR SOFTWARE ENGINEER</p></div><p class="tag">“Software engineer with 8+ years of experience building scalable web platforms and APIs. Passionate about clean architecture, mentoring, and shipping products that users love.”</p></section>
+<section class="fl"><h2 data-r>Filmography</h2><article class="film" data-r><div class="poster" style="--h:200"><span class="yr">2021</span><b>NORTHWIND LABS</b><i>★★★★★</i></div><div class="syn">
+<p class="gn">2021 – Present · Austin, TX · Runtime 5 yrs</p><h3>Senior Software Engineer</h3><p>Led a team of 6 engineers to rebuild the billing platform, cutting failures by 40%.</p><p>Designed event-driven microservices handling 2M+ requests per day.</p><p>Introduced code review guidelines and CI pipelines adopted company-wide.</p></div></article><article class="film" data-r><div class="poster" style="--h:320"><span class="yr">2018</span><b>BRIGHTPATH SOFTWARE</b><i>★★★★★</i></div><div class="syn">
+<p class="gn">2018 – 2021 · Dallas, TX · Runtime 3 yrs</p><h3>Software Engineer</h3><p>Built customer-facing dashboards in React and TypeScript.</p><p>Reduced page load times by 55% through caching and code splitting.</p><p>Mentored 4 junior developers through onboarding.</p></div></article><article class="film" data-r><div class="poster" style="--h:80"><span class="yr">2016</span><b>PIXEL FORGE STUDIO</b><i>★★★★★</i></div><div class="syn">
+<p class="gn">2016 – 2018 · Houston, TX · Runtime 2 yrs</p><h3>Junior Developer</h3><p>Developed REST APIs in Python and Node.js.</p><p>Wrote automated tests raising coverage from 30% to 85%.</p><p>Collaborated with designers on responsive UI components.</p></div></article></section>
+<section class="cast"><h2 data-r>Starring</h2><div class="crs" data-r><div class="cr"><span>JavaScript / TypeScript</span><i></i><b>95%</b></div><div class="cr"><span>Python</span><i></i><b>85%</b></div><div class="cr"><span>React</span><i></i><b>90%</b></div><div class="cr"><span>Node.js</span><i></i><b>88%</b></div><div class="cr"><span>AWS</span><i></i><b>80%</b></div><div class="cr"><span>Docker / K8s</span><i></i><b>75%</b></div><div class="cr"><span>PostgreSQL</span><i></i><b>82%</b></div><div class="cr"><span>System Design</span><i></i><b>85%</b></div></div></section>
+<section class="awards"><h2 data-r>Awards & Festivals</h2><div class="lau"><div class="lr" data-r><span>❦</span><div><small>OFFICIAL SELECTION</small><b>B.Sc. Computer Science</b><em>University of Texas · 2012 – 2016</em></div><span class="m">❦</span></div><div class="lr" data-r><span>❦</span><div><small>OFFICIAL SELECTION</small><b>Cloud Architecture Program</b><em>Online Tech Academy · 2020</em></div><span class="m">❦</span></div><div class="lr" data-r><span>❦</span><div><small>WINNER 2022</small><b>AWS Certified Solutions Architect</b></div><span class="m">❦</span></div><div class="lr" data-r><span>❦</span><div><small>WINNER 2020</small><b>Certified Scrum Master</b></div><span class="m">❦</span></div></div></section>
+<section class="roll" id="roll"><div class="rc" id="rc"><h4>DIRECTED BY</h4><p>Alex Morgan</p><h4>WRITTEN BY</h4><p>Alex Morgan</p><h4>LANGUAGES</h4><p>English</p><p>Spanish</p><p>German</p><h4>SPECIAL THANKS</h4><p>Hiking</p><p>Chess</p><p>Open Source</p><p>Photography</p>
+<h4>PROJECTS</h4><p>OpenMetrics Dashboard</p><p>TaskFlow CLI</p><h4>FOR BOOKINGS</h4><p><a href="mailto:alex.morgan@email.com">alex.morgan@email.com</a></p><p><a href="tel:+15551234567">+1 555 123 4567</a></p><p><a href="#">Austin, TX</a></p><p><a href="https://alexmorgan.dev">alexmorgan.dev</a></p><p><a href="https://linkedin.com/in/alexmorgan">linkedin.com/in/alexmorgan</a></p><h4 class="fin">THE END</h4></div></section>
+<script>window.CV={"name": "Alex Morgan", "title": "Senior Software Engineer", "email": "alex.morgan@email.com", "phone": "+1 555 123 4567", "location": "Austin, TX", "web": "alexmorgan.dev", "linkedin": "linkedin.com/in/alexmorgan", "summary": "Software engineer with 8+ years of experience building scalable web platforms and APIs. Passionate about clean architecture, mentoring, and shipping products that users love.", "skills": [["JavaScript / TypeScript", 95], ["Python", 85], ["React", 90], ["Node.js", 88], ["AWS", 80], ["Docker / K8s", 75], ["PostgreSQL", 82], ["System Design", 85]], "languages": [["English", 5], ["Spanish", 3], ["German", 2]], "certs": [["AWS Certified Solutions Architect", "2022"], ["Certified Scrum Master", "2020"]], "projects": [["OpenMetrics Dashboard", "Open-source monitoring dashboard with 3k+ GitHub stars."], ["TaskFlow CLI", "Developer productivity tool used by 500+ engineers."]], "interests": ["Hiking", "Chess", "Open Source", "Photography"], "exp": [{"role": "Senior Software Engineer", "co": "Northwind Labs", "dates": "2021 \u2013 Present", "loc": "Austin, TX", "pts": ["Led a team of 6 engineers to rebuild the billing platform, cutting failures by 40%.", "Designed event-driven microservices handling 2M+ requests per day.", "Introduced code review guidelines and CI pipelines adopted company-wide."], "y0": 2021, "y1": 2026, "n": 5}, {"role": "Software Engineer", "co": "BrightPath Software", "dates": "2018 \u2013 2021", "loc": "Dallas, TX", "pts": ["Built customer-facing dashboards in React and TypeScript.", "Reduced page load times by 55% through caching and code splitting.", "Mentored 4 junior developers through onboarding."], "y0": 2018, "y1": 2021, "n": 3}, {"role": "Junior Developer", "co": "Pixel Forge Studio", "dates": "2016 \u2013 2018", "loc": "Houston, TX", "pts": ["Developed REST APIs in Python and Node.js.", "Wrote automated tests raising coverage from 30% to 85%.", "Collaborated with designers on responsive UI components."], "y0": 2016, "y1": 2018, "n": 2}], "edu": [{"deg": "B.Sc. Computer Science", "sch": "University of Texas", "dates": "2012 \u2013 2016", "note": "GPA 3.8 / 4.0"}, {"deg": "Cloud Architecture Program", "sch": "Online Tech Academy", "dates": "2020", "note": "Professional certificate"}]};
+(function(){var d=document.documentElement;d.classList.add('js');
+window.THUMB=/thumb/.test(location.search);window.CALM=THUMB||matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(THUMB)d.classList.add('thumb');
+window.$=function(s,r){return (r||document).querySelector(s)};window.$$=function(s,r){return Array.from((r||document).querySelectorAll(s))};
+window.clamp=function(v,a,b){return Math.max(a,Math.min(b,v))};
+window.onView=function(el,fn,th){if(!el)return;if(CALM){fn(el);return}var o=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){fn(x.target);o.unobserve(x.target)}})},{threshold:th||.18});o.observe(el)};
+window.loop=function(fn){if(CALM){fn(0,0);return}var t0=performance.now(),l=t0;function f(t){fn((t-t0)/1000,(t-l)/1000);l=t;requestAnimationFrame(f)}requestAnimationFrame(f)};
+window.count=function(el,to,dur,suf){if(CALM){el.textContent=to+(suf||'');return}var t0=performance.now();dur=dur||1400;(function f(t){var k=clamp((t-t0)/dur,0,1);k=1-Math.pow(1-k,3);el.textContent=Math.round(to*k)+(suf||'');if(k<1)requestAnimationFrame(f)})(t0)};
+window.typeIt=function(el,txt,sp,done){if(CALM){el.textContent=txt;done&&done();return}var i=0;el.textContent='';(function s(){el.textContent=txt.slice(0,++i);if(i<txt.length)setTimeout(s,sp||28);else done&&done()})()};
+window.scrollP=function(){var h=d.scrollHeight-innerHeight;return h>0?scrollY/h:0};
+function rv(){$$('[data-r]').forEach(function(el){onView(el,function(x){var dl=+x.dataset.r||0;CALM?x.classList.add('in'):setTimeout(function(){x.classList.add('in')},dl)})})}
+document.readyState==='loading'?document.addEventListener('DOMContentLoaded',rv):rv();
+window.addEventListener('error',function(){$$('[data-r]').forEach(function(x){x.classList.add('in')})});
+})();
+</script>
+<script>try{}catch(err){console.error(err);document.querySelectorAll('[data-r]').forEach(function(x){x.classList.add('in')})}</script>
+</body></html>

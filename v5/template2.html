@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Priya Sharma · Terminal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=VT323&display=swap" rel="stylesheet">
+<style>:root{--g:#39ff14;--a:#ffcc00}*,*::before,*::after{box-sizing:border-box}html,body{margin:0;overflow-x:clip}img,svg{max-width:100%}a{color:inherit}
+
+body{background:#050805;color:var(--g);font:16px/1.5 'IBM Plex Mono',monospace;min-height:100vh}
+.crt{max-width:1100px;margin:0 auto;min-height:100vh;padding:24px;position:relative}
+.crt::before{content:"";position:fixed;inset:0;background:radial-gradient(ellipse at center,transparent 55%,#000 100%);pointer-events:none;z-index:3}
+.scan{position:fixed;inset:0;background:repeating-linear-gradient(0deg,#0000 0 2px,#00000055 2px 3px);pointer-events:none;z-index:4;animation:fl 6s infinite}
+@keyframes fl{0%,100%{opacity:.9}48%{opacity:.75}50%{opacity:1}}
+.bar{display:flex;gap:8px;align-items:center;padding:10px 14px;border:1px solid #1f3d22;border-bottom:0;background:#0b140c;border-radius:10px 10px 0 0;color:#6c8f70;font-size:13px}
+.bar i{width:12px;height:12px;border-radius:50%;background:#ff5f56}.bar i:nth-child(2){background:#ffbd2e}.bar i:nth-child(3){background:#27c93f}.bar span{margin-left:auto;margin-right:auto}
+.term{border:1px solid #1f3d22;background:#071007;padding:22px 24px 140px;border-radius:0 0 10px 10px;text-shadow:0 0 6px #39ff1466;min-height:80vh}
+pre{margin:0 0 6px;white-space:pre-wrap;font:inherit}
+.boot{color:#4f8f55;font-family:'VT323',monospace;font-size:20px;line-height:1.2}
+.pr{margin-top:16px}.u{color:var(--a)}.d{color:#5ec2ff}.cmd{color:#fff}
+.o{color:var(--g);padding:6px 0 4px 2px}.o b{color:#fff}.o i{color:var(--a);font-style:normal}.o a{color:#5ec2ff}
+.big{font-family:'VT323';font-size:clamp(3rem,9vw,6rem);line-height:1;display:block;color:#fff;text-shadow:0 0 18px var(--g)}
+.live{display:flex;align-items:center;gap:6px}#in{background:none;border:0;outline:0;color:#fff;font:inherit;flex:1;caret-color:var(--g);min-width:0;width:100%}
+.cur{display:none}
+.js .blk:not(.done){display:none}
+.chips{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);display:flex;gap:8px;flex-wrap:wrap;justify-content:center;z-index:5;padding:10px;background:#071007ee;border:1px solid #1f3d22;border-radius:12px;max-width:95vw}
+.chips button{background:#0e1f10;border:1px solid #2c5a31;color:var(--g);font:13px 'IBM Plex Mono';padding:6px 12px;border-radius:6px;cursor:pointer}
+.chips button:hover,.chips button.on{background:var(--g);color:#000}
+html.thumb .blk{display:block!important}
+
+
+@media print{[data-r]{opacity:1!important;transform:none!important;filter:none!important;clip-path:none!important}
+canvas,.noprint{display:none!important}*{animation:none!important;transition:none!important}}
+html.thumb *,html.thumb *::before,html.thumb *::after{animation-play-state:paused!important;transition:none!important}
+html.thumb [data-r]{opacity:1!important;transform:none!important;filter:none!important;clip-path:none!important}
+</style></head>
+<body>
+<div class="crt"><div class="scan"></div>
+<header class="bar"><i></i><i></i><i></i><span>priya@cv — zsh — 120×40</span></header>
+<div class="term" id="term"><pre class="boot" id="boot"></pre><div class="blk" data-cmd="whoami"><div class="pr"><span class="u">priya@cv</span>:<span class="d">~</span>$ <span class="cmd">whoami</span></div><pre class="o"><b class='big'>Priya Sharma</b>
+Marketing Manager · London, UK · 11+ yrs uptime</pre></div><div class="blk" data-cmd="cat about.md"><div class="pr"><span class="u">priya@cv</span>:<span class="d">~</span>$ <span class="cmd">cat about.md</span></div><pre class="o">Results-driven marketing manager with 7 years of experience in digital campaigns, brand strategy, and growth marketing across B2B and B2C markets.</pre></div><div class="blk" data-cmd="ls -la ~/experience"><div class="pr"><span class="u">priya@cv</span>:<span class="d">~</span>$ <span class="cmd">ls -la ~/experience</span></div><pre class="o">drwxr-xr-x  2020 – Present   <b>Bluebell Brands/</b>
+   ├─ role: <i>Marketing Manager</i>  @ London, UK
+   │  • Grew organic traffic by 120% in 18 months through a content-led SEO strategy.
+   │  • Managed a £1.2M annual budget across paid search, social and display.
+   │  • Launched 3 product campaigns generating 15k+ qualified leads.
+drwxr-xr-x  2017 – 2020      <b>Harbor &amp; Co/</b>
+   ├─ role: <i>Digital Marketing Specialist</i>  @ Manchester, UK
+   │  • Ran email automation programs with 38% average open rates.
+   │  • Improved paid social ROAS from 2.1x to 4.3x.
+   │  • Coordinated with sales to align messaging and lead scoring.
+drwxr-xr-x  2015 – 2017      <b>Greenleaf Media/</b>
+   ├─ role: <i>Marketing Assistant</i>  @ Leeds, UK
+   │  • Produced weekly social content for 12 client accounts.
+   │  • Assisted with event planning for 20+ industry events.
+   │  • Compiled monthly performance reports for stakeholders.</pre></div><div class="blk" data-cmd="skills --chart"><div class="pr"><span class="u">priya@cv</span>:<span class="d">~</span>$ <span class="cmd">skills --chart</span></div><pre class="o">SEO / SEM              ██████████████████░░ 92%
+Content Strategy       ██████████████████░░ 90%
+Google Analytics       █████████████████░░░ 88%
+Paid Social            █████████████████░░░ 85%
+Email Automation       ████████████████░░░░ 80%
+Brand Strategy         █████████████████░░░ 87%
+Copywriting            ████████████████░░░░ 84%
+Leadership             ████████████████░░░░ 82%</pre></div><div class="blk" data-cmd="cat education.log"><div class="pr"><span class="u">priya@cv</span>:<span class="d">~</span>$ <span class="cmd">cat education.log</span></div><pre class="o">[✓] M.A. Marketing &amp; Communications
+    University of Leeds · 2013 – 2015 · Distinction
+[✓] B.A. Business Administration
+    University of Leeds · 2010 – 2013 · First Class Honours
+[★] Google Ads Certification (2023)
+[★] HubSpot Inbound Marketing (2021)</pre></div><div class="blk" data-cmd="ls ~/projects"><div class="pr"><span class="u">priya@cv</span>:<span class="d">~</span>$ <span class="cmd">ls ~/projects</span></div><pre class="o">  ◆ <b>Rebrand 2022</b> — Led full rebrand across 6 markets, lifting brand recall by 25%.
+  ◆ <b>Growth Playbook</b> — Internal playbook adopted by 4 regional teams.</pre></div><div class="blk" data-cmd="echo $LANG $HOBBIES"><div class="pr"><span class="u">priya@cv</span>:<span class="d">~</span>$ <span class="cmd">echo $LANG $HOBBIES</span></div><pre class="o">English · Hindi · French
+Travel · Yoga · Podcasts · Cooking</pre></div><div class="blk" data-cmd="contact --open"><div class="pr"><span class="u">priya@cv</span>:<span class="d">~</span>$ <span class="cmd">contact --open</span></div><pre class="o">  email    → <a href="mailto:priya.sharma@email.com">priya.sharma@email.com</a>
+  phone    → <a href="tel:+447700900123">+44 7700 900123</a>
+  location → <a href="#">London, UK</a>
+  web      → <a href="https://priyasharma.co">priyasharma.co</a>
+  linkedin → <a href="https://linkedin.com/in/priyasharma">linkedin.com/in/priyasharma</a></pre></div>
+<div class="pr live"><span class="u">priya@cv</span>:<span class="d">~</span>$ <input id="in" autocomplete="off" spellcheck="false" aria-label="terminal input" placeholder="type 'help'"><span class="cur">█</span></div></div>
+<nav class="chips noprint"><button data-run="0">whoami</button><button data-run="1">cat</button><button data-run="2">ls</button><button data-run="3">skills</button><button data-run="4">cat</button><button data-run="5">ls</button><button data-run="6">echo</button><button data-run="7">contact</button></nav></div>
+<script>window.CV={"name": "Priya Sharma", "title": "Marketing Manager", "email": "priya.sharma@email.com", "phone": "+44 7700 900123", "location": "London, UK", "web": "priyasharma.co", "linkedin": "linkedin.com/in/priyasharma", "summary": "Results-driven marketing manager with 7 years of experience in digital campaigns, brand strategy, and growth marketing across B2B and B2C markets.", "skills": [["SEO / SEM", 92], ["Content Strategy", 90], ["Google Analytics", 88], ["Paid Social", 85], ["Email Automation", 80], ["Brand Strategy", 87], ["Copywriting", 84], ["Leadership", 82]], "languages": [["English", 5], ["Hindi", 5], ["French", 3]], "certs": [["Google Ads Certification", "2023"], ["HubSpot Inbound Marketing", "2021"]], "projects": [["Rebrand 2022", "Led full rebrand across 6 markets, lifting brand recall by 25%."], ["Growth Playbook", "Internal playbook adopted by 4 regional teams."]], "interests": ["Travel", "Yoga", "Podcasts", "Cooking"], "exp": [{"role": "Marketing Manager", "co": "Bluebell Brands", "dates": "2020 \u2013 Present", "loc": "London, UK", "pts": ["Grew organic traffic by 120% in 18 months through a content-led SEO strategy.", "Managed a \u00a31.2M annual budget across paid search, social and display.", "Launched 3 product campaigns generating 15k+ qualified leads."], "y0": 2020, "y1": 2026, "n": 6}, {"role": "Digital Marketing Specialist", "co": "Harbor & Co", "dates": "2017 \u2013 2020", "loc": "Manchester, UK", "pts": ["Ran email automation programs with 38% average open rates.", "Improved paid social ROAS from 2.1x to 4.3x.", "Coordinated with sales to align messaging and lead scoring."], "y0": 2017, "y1": 2020, "n": 3}, {"role": "Marketing Assistant", "co": "Greenleaf Media", "dates": "2015 \u2013 2017", "loc": "Leeds, UK", "pts": ["Produced weekly social content for 12 client accounts.", "Assisted with event planning for 20+ industry events.", "Compiled monthly performance reports for stakeholders."], "y0": 2015, "y1": 2017, "n": 2}], "edu": [{"deg": "M.A. Marketing & Communications", "sch": "University of Leeds", "dates": "2013 \u2013 2015", "note": "Distinction"}, {"deg": "B.A. Business Administration", "sch": "University of Leeds", "dates": "2010 \u2013 2013", "note": "First Class Honours"}]};
+(function(){var d=document.documentElement;d.classList.add('js');
+window.THUMB=/thumb/.test(location.search);window.CALM=THUMB||matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(THUMB)d.classList.add('thumb');
+window.$=function(s,r){return (r||document).querySelector(s)};window.$$=function(s,r){return Array.from((r||document).querySelectorAll(s))};
+window.clamp=function(v,a,b){return Math.max(a,Math.min(b,v))};
+window.onView=function(el,fn,th){if(!el)return;if(CALM){fn(el);return}var o=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){fn(x.target);o.unobserve(x.target)}})},{threshold:th||.18});o.observe(el)};
+window.loop=function(fn){if(CALM){fn(0,0);return}var t0=performance.now(),l=t0;function f(t){fn((t-t0)/1000,(t-l)/1000);l=t;requestAnimationFrame(f)}requestAnimationFrame(f)};
+window.count=function(el,to,dur,suf){if(CALM){el.textContent=to+(suf||'');return}var t0=performance.now();dur=dur||1400;(function f(t){var k=clamp((t-t0)/dur,0,1);k=1-Math.pow(1-k,3);el.textContent=Math.round(to*k)+(suf||'');if(k<1)requestAnimationFrame(f)})(t0)};
+window.typeIt=function(el,txt,sp,done){if(CALM){el.textContent=txt;done&&done();return}var i=0;el.textContent='';(function s(){el.textContent=txt.slice(0,++i);if(i<txt.length)setTimeout(s,sp||28);else done&&done()})()};
+window.scrollP=function(){var h=d.scrollHeight-innerHeight;return h>0?scrollY/h:0};
+function rv(){$$('[data-r]').forEach(function(el){onView(el,function(x){var dl=+x.dataset.r||0;CALM?x.classList.add('in'):setTimeout(function(){x.classList.add('in')},dl)})})}
+document.readyState==='loading'?document.addEventListener('DOMContentLoaded',rv):rv();
+window.addEventListener('error',function(){$$('[data-r]').forEach(function(x){x.classList.add('in')})});
+})();
+</script>
+<script>try{
+var T=$('#term'),B=$$('.blk'),i=0,busy=false,lines=['NeuroBIOS v5.0  (c) 2026','Memory test ....... 65536K OK','Loading kernel modules [####################] 100%','Mounting /home/'+CV.name.split(' ')[0].toLowerCase()+' ............ done','Starting cv-daemon ................... [ OK ]',''];
+function run(k,cb){var b=B[k];if(!b||b.classList.contains('done')){cb&&cb();return}busy=true;b.classList.add('done');var c=$('.cmd',b),o=$('.o',b),full=c.textContent,html=o.innerHTML;o.style.visibility='hidden';
+typeIt(c,full,45,function(){setTimeout(function(){o.style.visibility='';o.style.clipPath='inset(0 0 100% 0)';o.animate([{clipPath:'inset(0 0 100% 0)'},{clipPath:'inset(0 0 0 0)'}],{duration:CALM?0:Math.min(1600,o.textContent.length*3),easing:'steps(24)',fill:'forwards'});
+$$('.chips button')[k].classList.add('on');setTimeout(function(){busy=false;cb&&cb()},CALM?0:500)},200)})}
+function next(){if(i<B.length&&!busy)run(i++,function(){window.scrollTo({top:document.body.scrollHeight,behavior:CALM?'auto':'smooth'});setTimeout(next,900)})}
+if(CALM){B.forEach(function(b){b.classList.add('done')});$('#boot').textContent=lines.join('\n')}else{var li=0;(function bt(){if(li<lines.length){$('#boot').textContent+=lines[li++]+'\n';setTimeout(bt,180)}else{next()}})()}
+addEventListener('wheel',function(ev){if(ev.deltaY>0)next()},{passive:true});addEventListener('touchmove',next,{passive:true});addEventListener('keydown',function(ev){if(ev.key==='ArrowDown'||ev.key===' '&&document.activeElement!==$('#in'))next()});
+$$('.chips button').forEach(function(b){b.onclick=function(){var k=+b.dataset.run;function go(){if(i<=k){run(i++,go)}else{B[k].scrollIntoView({behavior:'smooth'})}}go()}});
+var hist=document.createElement('div');$('#in').addEventListener('keydown',function(ev){if(ev.key!=='Enter')return;var v=this.value.trim();this.value='';var r=document.createElement('pre');r.className='o';
+var idx=B.findIndex(function(b){return b.dataset.cmd.split(' ')[0]===v.split(' ')[0]||b.dataset.cmd===v});
+if(v==='help')r.textContent='commands: '+B.map(function(b){return b.dataset.cmd.split(' ')[0]}).join(', ')+', clear, matrix, hire';
+else if(v==='clear'){$$('.o.extra').forEach(function(x){x.remove()});return}
+else if(v==='hire'){r.innerHTML='<b>Great choice.</b> Opening mail client...';setTimeout(function(){location.href='mailto:'+CV.email},900)}
+else if(v==='matrix'){document.body.style.filter='hue-rotate(180deg)';r.textContent='wake up, recruiter...';setTimeout(function(){document.body.style.filter=''},2500)}
+else if(idx>=0){B[idx].classList.remove('done');var cl=B[idx].cloneNode(true);B[idx].classList.add('done');cl.classList.add('done');cl.querySelector('.pr').remove();r=cl}
+else r.textContent='zsh: command not found: '+v+"  (try 'help')";r.classList.add('extra');$('.live').before(r);r.scrollIntoView({block:'end'})});
+T.addEventListener('click',function(){$('#in').focus({preventScroll:true})});
+}catch(err){console.error(err);document.querySelectorAll('[data-r]').forEach(function(x){x.classList.add('in')})}</script>
+</body></html>

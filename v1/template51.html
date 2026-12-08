@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Priya Sharma – CV (Template 51: Classic · Teal)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;700&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>:root{--accent:#0f766e;--accent2:#14b8a6;--text:#14302d;--muted:#5b706d;--paper:#fbfefd;--side-bg:#134e4a;--side-text:#e3f7f4;--side-accent:#5eead4;--head:'Fraunces';--body:'DM Sans'}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e9ebef;font-family:var(--body),system-ui,sans-serif;color:var(--text);font-size:10pt;line-height:1.5;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;min-height:297mm;margin:24px auto;background:var(--paper);box-shadow:0 6px 30px rgba(0,0,0,.12);overflow:hidden;position:relative}
+h1,h2,h3{font-family:var(--head),Georgia,serif;line-height:1.2}
+.pad{padding:26px 36px}
+.name{font-size:26pt;font-weight:700;color:var(--accent);letter-spacing:.3px}
+.role{font-size:12pt;color:var(--muted);margin-top:4px;letter-spacing:1px;text-transform:uppercase}
+.nb.big .name{font-size:30pt}.nb.huge .name{font-size:40pt;font-weight:400}
+.sec{margin-bottom:18px}.sec:last-child{margin-bottom:0}
+.sh{font-size:12pt;color:var(--accent);margin-bottom:10px;text-transform:uppercase;letter-spacing:1.5px;position:relative}
+.item{margin-bottom:12px}.item:last-child{margin-bottom:0}
+.ih{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.ih h3,.proj h3{font-size:11pt;font-weight:700}
+.date{font-size:8.5pt;color:var(--muted);white-space:nowrap;font-weight:600}
+.org{color:var(--accent2);font-weight:600;font-size:9.5pt}
+.note{color:var(--muted);font-size:9pt}
+.item ul{margin:4px 0 0 16px}.item li{margin-bottom:2px}
+.proj{margin-bottom:8px}.proj p{color:var(--muted)}
+.cert{display:flex;justify-content:space-between;gap:8px;margin-bottom:6px}
+.contact{list-style:none;display:flex;flex-direction:column;gap:6px;font-size:9pt}
+.contact li{display:flex;align-items:center;gap:8px;word-break:break-word}
+.contact.inline{flex-direction:row;flex-wrap:wrap;gap:6px 18px}
+.contact.center{justify-content:center}
+.ic{width:14px;height:14px;flex:none;color:var(--accent)}
+.photo{width:96px;height:96px;flex:none;display:flex;align-items:center;justify-content:center;font-family:var(--head);font-size:30pt;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent2));border:4px solid var(--paper);box-shadow:0 2px 10px rgba(0,0,0,.15)}
+.photo img{width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.photo-circle{border-radius:50%}.photo-rounded{border-radius:18px}.photo-square{border-radius:0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.bar-row{margin-bottom:7px;font-size:9pt}.bar{height:6px;border-radius:3px;background:color-mix(in srgb,currentColor 15%,transparent);margin-top:3px}
+.bar i{display:block;height:100%;border-radius:3px;background:var(--fill,var(--accent))}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{padding:3px 10px;border-radius:999px;font-size:8.5pt;background:var(--fill,var(--accent));color:#fff}
+.tags.soft .tag{background:transparent;border:1px solid currentColor;color:inherit;opacity:.85}
+.dot-row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;font-size:9pt}
+.dot-row small{opacity:.65;font-size:8pt;margin-left:4px}
+.dots{display:inline-flex;gap:4px}.dots i{width:9px;height:9px;border-radius:50%;background:color-mix(in srgb,currentColor 18%,transparent)}
+.dots i.on{background:var(--fill,var(--accent))}
+.plain{list-style:none}.plain li{padding:3px 0;border-bottom:1px dashed color-mix(in srgb,currentColor 20%,transparent);font-size:9pt}
+.h-underline .sh{padding-bottom:5px;border-bottom:2px solid var(--accent)}
+.h-leftbar .sh{padding-left:10px;border-left:4px solid var(--accent2)}
+.h-lineafter .sh{display:flex;align-items:center;gap:10px}.h-lineafter .sh::after{content:"";flex:1;height:1px;background:currentColor;opacity:.4}
+.h-pill .sh span{display:inline-block;padding:3px 14px;border-radius:999px;background:var(--accent);color:#fff}
+.h-boxed .sh span{display:inline-block;padding:2px 10px;border:2px solid currentColor}
+.h-dotted .sh{padding-bottom:5px;border-bottom:2px dotted var(--accent2)}
+.h-dotted .sh::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent2);margin-right:8px;vertical-align:middle}
+.side{padding:30px 24px}
+.side .photo{margin:0 auto 20px}
+.side.dark{background:var(--side-bg);color:var(--side-text);--fill:var(--side-accent)}
+.side.dark .sh,.side.dark .ic{color:var(--side-accent)}.side.dark .sh{border-color:var(--side-accent)}
+.h-pill .side.dark .sh span{background:var(--side-accent);color:var(--side-bg)}
+.side.dark .photo{border-color:var(--side-bg)}
+.side.light{background:color-mix(in srgb,var(--accent) 7%,var(--paper))}
+.side.tint{background:color-mix(in srgb,var(--accent2) 10%,var(--paper));border-right:3px solid var(--accent2)}
+.side .contact{margin-bottom:20px}
+.grid-side-l{display:grid;grid-template-columns:70mm 1fr;min-height:297mm}
+.grid-side-l.thin{grid-template-columns:62mm 1fr;min-height:auto}
+.grid-side-r{display:grid;grid-template-columns:1fr 68mm;min-height:297mm}
+.nb{margin-bottom:18px}
+.c-head{text-align:center;padding:34px 36px 18px;border-bottom:3px double var(--accent)}
+.c-head .photo{margin:0 auto 12px}.c-head .nb{margin-bottom:10px}
+.banner{background:var(--accent);color:#fff}
+.banner-in{display:flex;align-items:center;gap:24px;padding:30px 36px 22px}
+.banner .name{color:#fff}.banner .role{color:rgba(255,255,255,.85)}.banner .nb{margin:0}
+.banner .photo{border-color:rgba(255,255,255,.6)}
+.contact.strip{background:rgba(0,0,0,.22);padding:10px 36px;color:#fff}.contact.strip .ic{color:#fff}
+.cols-21{display:grid;grid-template-columns:1.8fr 1fr;gap:28px}
+.t-head{display:flex;align-items:center;gap:20px;padding:34px 36px 10px}
+.t-head .nb{flex:1;margin:0}.t-mark{width:12px;align-self:stretch;background:linear-gradient(var(--accent),var(--accent2));border-radius:6px}
+.t-contact{padding:8px 36px 12px;border-bottom:1px solid color-mix(in srgb,var(--accent) 25%,transparent)}
+.timeline .s-exp .items,.timeline .s-edu .items{border-left:2px solid var(--accent2);margin-left:6px;padding-left:20px}
+.timeline .s-exp .item,.timeline .s-edu .item{position:relative}
+.timeline .s-exp .item::before,.timeline .s-edu .item::before{content:"";position:absolute;left:-27px;top:4px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:3px solid var(--accent)}
+.split-head{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:30px 36px 20px;border-bottom:4px solid var(--accent);background:color-mix(in srgb,var(--accent) 5%,var(--paper))}
+.sh-left{display:flex;align-items:center;gap:18px}.sh-left .nb{margin:0}
+.contact.right{align-items:flex-end;text-align:right}.contact.right li{flex-direction:row-reverse}
+.rule-left{border-left:1px solid color-mix(in srgb,var(--accent) 25%,transparent);padding-left:22px}
+.L-cards .page{background:color-mix(in srgb,var(--accent) 6%,#f4f5f7)}
+.cards-wrap{padding:22px}
+.card{background:var(--paper);border-radius:12px;padding:18px 20px;box-shadow:0 1px 4px rgba(0,0,0,.08);margin-bottom:14px}
+.card-head{display:flex;flex-wrap:wrap;align-items:center;gap:20px;border-top:5px solid var(--accent)}
+.card-head .nb{margin:0;flex:1}.card-head .contact{flex-basis:100%}
+.cards{display:grid;grid-template-columns:1.7fr 1fr;gap:14px}
+.g-head{display:flex;justify-content:space-between;align-items:center;padding:40px 36px 10px}.g-head .nb{margin:0}
+.g-contact{padding:0 36px 16px}
+.gutter .sec{display:grid;grid-template-columns:38mm 1fr;gap:18px;padding-top:14px;border-top:1px solid color-mix(in srgb,var(--text) 12%,transparent)}
+.gutter .sh{font-size:10pt}
+.topbar{height:12px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.x-head{text-align:center;padding:28px 36px 18px;border-bottom:1px solid color-mix(in srgb,var(--accent) 30%,transparent)}
+.x-head .photo{margin:0 auto 12px}.x-head .nb{margin-bottom:10px}
+.x-head .name{font-size:30pt;letter-spacing:3px;text-transform:uppercase;color:var(--text)}
+.cols-x{display:grid;grid-template-columns:1fr 62mm;gap:26px}
+.cols-x aside{border-left:2px solid var(--accent);padding-left:20px}
+.a-head{background:linear-gradient(120deg,var(--accent),var(--accent2));clip-path:polygon(0 0,100% 0,100% 78%,0 100%);padding:34px 36px 54px;color:#fff}
+.a-in{display:flex;justify-content:space-between;align-items:center}.a-in .nb{margin:0}
+.a-head .name{color:#fff}.a-head .role{color:rgba(255,255,255,.85)}
+@media print{body{background:none}.page{margin:0;box-shadow:none}}
+@page{size:A4;margin:0}
+</style>
+</head>
+<body class="L-classic h-pill">
+<!-- Template 51: layout=Classic, theme=teal, headings=pill, skills=bars, photo=rounded -->
+<!-- To use a real photo, replace the initials inside <div class="photo ..."> with <img src="photo.jpg" alt=""> -->
+<div class="page">
+<header class="c-head"><div class="photo photo-rounded">PS</div><div class="nb"><h1 class="name">Priya Sharma</h1><div class="role">Marketing Manager</div></div><ul class="contact inline center"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h20v16H2z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2 4l10 8 10-8" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>priya.sharma@email.com</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11 18h2" stroke="currentColor" stroke-width="2"/></svg><span>+44 7700 900123</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.5" fill="currentColor"/></svg><span>London, UK</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2 12h20M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>priyasharma.co</span></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 10v7M7 7v.01M11 17v-7M11 13a3 3 0 0 1 6 0v4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>linkedin.com/in/priyasharma</span></li></ul></header>
+<main class="pad"><section class="sec s-summary"><h2 class="sh"><span>Profile</span></h2><div class="sb"><p class="summary">Results-driven marketing manager with 7 years of experience in digital campaigns, brand strategy, and growth marketing across B2B and B2C markets.</p></div></section><section class="sec s-exp"><h2 class="sh"><span>Experience</span></h2><div class="sb"><div class="items"><div class="item"><div class="ih"><h3>Marketing Manager</h3><span class="date">2020 – Present</span></div><div class="org">Bluebell Brands · London, UK</div><ul><li>Grew organic traffic by 120% in 18 months through a content-led SEO strategy.</li><li>Managed a £1.2M annual budget across paid search, social and display.</li><li>Launched 3 product campaigns generating 15k+ qualified leads.</li></ul></div><div class="item"><div class="ih"><h3>Digital Marketing Specialist</h3><span class="date">2017 – 2020</span></div><div class="org">Harbor &amp; Co · Manchester, UK</div><ul><li>Ran email automation programs with 38% average open rates.</li><li>Improved paid social ROAS from 2.1x to 4.3x.</li><li>Coordinated with sales to align messaging and lead scoring.</li></ul></div><div class="item"><div class="ih"><h3>Marketing Assistant</h3><span class="date">2015 – 2017</span></div><div class="org">Greenleaf Media · Leeds, UK</div><ul><li>Produced weekly social content for 12 client accounts.</li><li>Assisted with event planning for 20+ industry events.</li><li>Compiled monthly performance reports for stakeholders.</li></ul></div></div></div></section><section class="sec s-edu"><h2 class="sh"><span>Education</span></h2><div class="sb"><div class="items"><div class="item"><div class="ih"><h3>M.A. Marketing &amp; Communications</h3><span class="date">2013 – 2015</span></div><div class="org">University of Leeds</div><div class="note">Distinction</div></div><div class="item"><div class="ih"><h3>B.A. Business Administration</h3><span class="date">2010 – 2013</span></div><div class="org">University of Leeds</div><div class="note">First Class Honours</div></div></div></div></section><section class="sec s-skills"><h2 class="sh"><span>Skills</span></h2><div class="sb"><div class="skills sk-bars"><div class="bar-row"><span>SEO / SEM</span><div class="bar"><i style="width:92%"></i></div></div><div class="bar-row"><span>Content Strategy</span><div class="bar"><i style="width:90%"></i></div></div><div class="bar-row"><span>Google Analytics</span><div class="bar"><i style="width:88%"></i></div></div><div class="bar-row"><span>Paid Social</span><div class="bar"><i style="width:85%"></i></div></div><div class="bar-row"><span>Email Automation</span><div class="bar"><i style="width:80%"></i></div></div><div class="bar-row"><span>Brand Strategy</span><div class="bar"><i style="width:87%"></i></div></div><div class="bar-row"><span>Copywriting</span><div class="bar"><i style="width:84%"></i></div></div><div class="bar-row"><span>Leadership</span><div class="bar"><i style="width:82%"></i></div></div></div></div></section><section class="sec s-proj"><h2 class="sh"><span>Projects</span></h2><div class="sb"><div class="proj"><h3>Rebrand 2022</h3><p>Led full rebrand across 6 markets, lifting brand recall by 25%.</p></div><div class="proj"><h3>Growth Playbook</h3><p>Internal playbook adopted by 4 regional teams.</p></div></div></section>
+<div class="grid2"><section class="sec s-lang"><h2 class="sh"><span>Languages</span></h2><div class="sb"><div class="dot-row"><span>English <small>Native</small></span><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div><div class="dot-row"><span>Hindi <small>Native</small></span><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div><div class="dot-row"><span>French <small>Intermediate</small></span><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div></div></section><section class="sec s-certs"><h2 class="sh"><span>Certifications</span></h2><div class="sb"><div class="cert"><b>Google Ads Certification</b><span class="date">2023</span></div><div class="cert"><b>HubSpot Inbound Marketing</b><span class="date">2021</span></div></div></section></div></main>
+</div>
+</body>
+</html>
